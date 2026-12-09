@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nacaudit"
+version = "1.0.0"
+description = "Plug into a wall port and find out what protects it: 802.1X or nothing, whether DHCP and other hosts are reachable before authentication, which EAP methods the RADIUS server accepts, and whether MACsec is used."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "nac", "ieee8021x", "eapol", "eap", "radius", "macsec", "wired"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/NACAudit"
+Issues = "https://github.com/BegdeBekir/NACAudit/issues"
+
+[project.scripts]
+nacaudit = "nacaudit.cli:main"
+
+[tool.setuptools]
+packages = ["nacaudit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
