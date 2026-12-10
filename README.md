@@ -4,6 +4,10 @@
 
 **Plug into a wall port and find out what protects it: 802.1X or nothing, whether DHCP and other hosts are reachable before authentication, which EAP methods the RADIUS server accepts, and whether MACsec is used.**
 
+![NACAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 The first thing a visitor, a contractor or a planted device does on an internal network is plug into a free wall port.
 NACAudit answers whether that gets them anywhere:
 
